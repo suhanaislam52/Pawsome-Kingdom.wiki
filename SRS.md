@@ -1,4 +1,4 @@
- # Pawsome Kingdom
+ # Pawsome Kingdom 
 **_Software Engineering_**
 
 **_Course Code: CSE327_**
@@ -12,7 +12,7 @@
 
 ## Contents:
 
-1. Introduction
+1. Introduction 
 
 1.1 Purpose
 
