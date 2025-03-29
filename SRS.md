@@ -26,7 +26,7 @@
 
 2. Overall Description
 
-2.1 User Classes and Characteristics
+2.1 User Classes and Characteristics 
 
 2.2 User Needs
 
